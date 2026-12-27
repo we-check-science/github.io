@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новостная лента</title>
+    <!-- Подключение стилей -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Блок фильтров -->
+    <div id="filters" class="filtros">
+        <input type="search" id="searchInput" placeholder="Поиск по тексту...">
+
+        <select id="authorSelect">
+          <option value="">Все авторы</option>
+        </select>
+
+        <select id="sectionSelect">
+          <option value="">Все разделы</option>
+        </select>
+
+        <select id="tagSelect">
+          <option value="">Все теги</option>
+        </select>
+
+        <button type="button" id="resetBtn">Сбросить</button>
+    </div>
+
+    <hr>
+
+      <!-- Сюда будут выводиться посты -->
+      <div id="postsContainer">Загрузка...</div>
+  
+
+    <!-- Подключение скриптов в конце body для быстрой загрузки страницы -->
+    <script src="script.js"></script>
+</body>
+</html>
